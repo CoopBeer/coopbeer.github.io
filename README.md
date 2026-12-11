@@ -22,6 +22,8 @@ GitHub Pages, a partir da raiz da branch `main`. Alterações no site são publi
 
 A CoopBeer está em formação. A identidade visual desta versão é provisória e não utiliza a Cooperative Marque oficial. O encontro de 22/01/2027 é apresentado como previsto, sem anunciar a constituição jurídica ou condições de venda ainda não confirmadas.
 
+O rodapé contém um link informativo para o movimento SomosCoop. A aplicação institucional da marca oficial depende da regularidade da cooperativa perante o Sistema OCB ou de autorização expressa. Consulte as [orientações do Sistema OCB](https://www.somoscooperativismo.coop.br/contatos/perguntas-frequentes) e a [Central da Marca](https://central.somos.coop.br/).
+
 O repositório é público. Use issues para tarefas, correções ou melhorias concretas do site. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.
 
 ### Identidade visual e imagens
