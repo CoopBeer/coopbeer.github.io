@@ -307,3 +307,7 @@ nav .nav-join { border-bottom-color: var(--rust); }
 /* Informational link to the Brazilian cooperative movement. */
 .footer-info p { margin: 0 0 .45rem; font-size: .86rem; }
 .footer-info p:last-child { margin-bottom: 0; }
+
+.movement-reference { margin-bottom: .9rem; }
+.movement-logo { display: inline-block; }
+.movement-logo img { display: block; width: 160px; max-width: 100%; height: auto; }
