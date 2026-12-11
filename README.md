@@ -22,4 +22,4 @@ GitHub Pages, a partir da raiz da branch `main`. Alterações no site são publi
 
 A CoopBeer está em formação. A identidade visual desta versão é provisória e não utiliza a Cooperative Marque oficial. O encontro de 22/01/2027 é apresentado como previsto, sem anunciar a constituição jurídica ou condições de venda ainda não confirmadas.
 
-O canal de discussão é público. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.
+O repositório é público. Use issues para tarefas, correções ou melhorias concretas do site. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.

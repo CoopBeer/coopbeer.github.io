@@ -51,12 +51,8 @@ p { margin: 0 0 1rem; }
 .activities p { padding-left: 1rem; position: relative; margin: 0 0 .7rem; }
 .activities p::before { content: ""; width: 5px; height: 5px; position: absolute; left: 0; top: .7em; background: var(--red); }
 .note { font-size: .9rem; margin: 1rem 0 0; color: var(--muted); }
-.participation { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.5rem, 6vw, 4.5rem); }
+.participation > div { max-width: 740px; }
 .participation p:last-child { margin-bottom: 0; }
-.contact { align-self: start; padding: 1.4rem 0 0; border-top: 3px solid var(--red); }
-.contact > a { display: flex; justify-content: space-between; align-items: center; gap: .8rem; font-weight: 700; color: var(--red); text-decoration: underline; }
-.contact > a:hover { color: var(--ink); }
-.contact p { font-size: .88rem; color: var(--muted); margin: .8rem 0 0; }
 .footer { border-top: 3px solid var(--ink); padding-block: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; font-size: .85rem; }
 .footer p { color: var(--muted); margin: .2rem 0 0; max-width: 400px; }
 .footer > div:last-child { text-align: right; }
@@ -66,7 +62,7 @@ p { margin: 0 0 1rem; }
   nav { gap: 1rem; }
   .masthead { padding: 1.6rem 0; }
   .masthead h1 { font-size: clamp(3.5rem, 14vw, 7rem); }
-  .intro-grid, .participation { grid-template-columns: 1fr; }
+  .intro-grid { grid-template-columns: 1fr; }
   .intro-grid { padding-block: 1.8rem 2rem; gap: 2rem; }
   .event { max-width: 500px; }
   .day { font-size: 4.8rem; }
