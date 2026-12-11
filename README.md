@@ -24,9 +24,9 @@ A CoopBeer está em formação. A identidade visual desta versão é provisória
 
 O repositório é público. Use issues para tarefas, correções ou melhorias concretas do site. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.
 
-### Fotografias
+### Identidade visual e fotografias
 
-Fotografias ilustrativas, não retratam os cooperados ou os produtos da CoopBeer. Licença: [Unsplash License](https://unsplash.com/license).
+- `assets/logo.svg`: vetorização da logo provisória fornecida para uso no site, preservando a composição em azul e cobre.
+- `assets/encontro.webp` e `assets/cervejas.webp`: recortes de fotografias do acervo do Untappd de um dos integrantes, disponibilizado para a iniciativa. Não representam produtos comerciais próprios da CoopBeer. Sem pessoas identificáveis ou marca aplicada à fotografia.
 
-- `assets/encontro.webp`: [Christian Agbede — Friends toasting with glasses of beer](https://unsplash.com/photos/friends-toasting-with-glasses-of-beer-TesbfeRBCnc), recortada e otimizada.
-- `assets/cervejas.webp`: [Daniel — A group of beer glasses on a table](https://unsplash.com/photos/a-group-of-beer-glasses-on-a-table-9sdLilRcTI4), redimensionada e otimizada.
+As imagens são servidas localmente, sem bancos externos e sem dependências de serviços de fotografia.
