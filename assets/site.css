@@ -217,3 +217,89 @@ nav .nav-join { border-bottom-color: var(--rust); }
   .about h2 { max-width: none; }
   .about-copy { order: initial; }
 }
+
+/* Adult-audience notice: the page remains hidden until a choice is made. */
+[hidden] { display: none !important; }
+.age-gate {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(1.2rem, 5vw, 3rem);
+  background: var(--paper);
+  color: var(--ink);
+}
+.age-panel {
+  width: min(100%, 30rem);
+  text-align: center;
+}
+.age-logo {
+  display: block;
+  width: min(15rem, 85%);
+  height: auto;
+  margin: 0 auto 2rem;
+}
+.age-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  flex: none;
+}
+.age-panel > .age-mark { color: var(--rust); margin-bottom: 1rem; }
+.age-panel h2 {
+  font-size: clamp(1.65rem, 4.8vw, 2.2rem);
+  letter-spacing: -.045em;
+  line-height: 1.2;
+  margin: 0 0 .9rem;
+}
+.age-panel p { color: var(--muted); }
+.age-actions { display: grid; gap: .65rem; margin: 1.6rem 0 1rem; }
+.age-actions button {
+  width: 100%;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+  min-height: 48px;
+  padding: .85rem 1rem;
+  cursor: pointer;
+}
+.age-actions #age-yes { color: var(--paper); background: var(--ink); }
+.age-actions button:hover:not(:disabled) { outline: 2px solid var(--ink); outline-offset: 2px; }
+.age-actions button:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
+.age-actions button:disabled { cursor: not-allowed; opacity: .65; }
+.age-panel .age-privacy { font-size: .86rem; }
+.age-panel .age-warning {
+  color: var(--ink);
+  font-size: .95rem;
+  font-weight: 700;
+  border-top: 1px solid var(--line);
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+}
+#age-denied p + p { margin-top: .6rem; }
+.legal-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-block: 1.4rem 1.9rem;
+  border-top: 1px solid var(--line);
+  line-height: 1.55;
+}
+.legal-warning > div { max-width: 860px; }
+.legal-warning p { margin: 0 0 .4rem; font-size: .95rem; }
+.legal-warning .legal-reference { color: var(--muted); font-size: .85rem; margin: 0; }
+.hero-photo figcaption strong { color: var(--ink); font-size: .85rem; }
+@media (max-width: 360px) {
+  .age-actions button { font-size: .92rem; }
+  .legal-warning { gap: .7rem; }
+  .legal-warning .age-mark { width: 2.5rem; height: 2.5rem; font-size: .95rem; }
+}

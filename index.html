@@ -9,13 +9,36 @@
   <meta property="og:title" content="CoopBeer — Rio de Janeiro">
   <meta property="og:description" content="Uma cooperativa cervejeira em formação. Lançamento previsto para 22 de janeiro de 2027.">
   <meta property="og:url" content="https://coopbeer.github.io/">
-  <meta property="og:image" content="https://coopbeer.github.io/assets/hero.webp">
+  <meta property="og:image" content="https://coopbeer.github.io/assets/logo-original.webp">
   <link rel="canonical" href="https://coopbeer.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/age-gate.js" defer></script>
   <title>CoopBeer — Rio de Janeiro</title>
 </head>
 <body>
+  <section id="age-gate" class="age-gate" aria-labelledby="age-title">
+    <div class="age-panel">
+      <img class="age-logo" src="assets/logo.webp" alt="CoopBeer" width="1073" height="261">
+      <span class="age-mark" aria-hidden="true">18+</span>
+      <h2 id="age-title" tabindex="-1">Você tem 18 anos ou mais?</h2>
+      <div id="age-question">
+        <p>Este site contém informações sobre cervejas e é destinado ao público adulto.</p>
+        <div class="age-actions">
+          <button id="age-yes" type="button" disabled>Sim, tenho 18 anos ou mais</button>
+          <button id="age-no" type="button" disabled>Não, tenho menos de 18 anos</button>
+        </div>
+        <p class="age-privacy">A resposta fica nesta sessão do navegador. Não solicitamos documentos nem data de nascimento.</p>
+        <noscript><p>Ative o JavaScript para responder à confirmação de idade. O conteúdo permanece indisponível enquanto não houver confirmação.</p></noscript>
+      </div>
+      <div id="age-denied" hidden>
+        <p>O acesso não é permitido a menores de 18 anos.</p>
+        <p>Você pode fechar esta página.</p>
+      </div>
+      <p class="age-warning">Beba com moderação. Se beber, não dirija.</p>
+    </div>
+  </section>
+  <div id="site-content" hidden inert>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -32,7 +55,7 @@
       <div class="hero-copy">
         <div class="hero-inner">
           <p class="place">Rio de Janeiro, Brasil</p>
-          <h1 id="titulo"><img src="assets/logo.webp" alt="CoopBeer" width="1073" height="261"></h1>
+          <h1 id="titulo" tabindex="-1"><img src="assets/logo.webp" alt="CoopBeer" width="1073" height="261"></h1>
           <p class="hero-subtitle">Cooperativa cervejeira<br class="desktop-break"> em formação.</p>
           <p class="hero-description">Somos um grupo de pessoas que gosta de cerveja e acredita no cooperativismo.</p>
           <a class="hero-link" href="#encontro">Nosso primeiro evento <span aria-hidden="true">↓</span></a>
@@ -40,7 +63,7 @@
       </div>
       <figure class="hero-photo">
         <img src="assets/hero.webp" alt="Copo de cerveja com a marca CoopBeer sobre um balcão de madeira" width="1440" height="810" fetchpriority="high">
-        <figcaption>Imagem ilustrativa.</figcaption>
+        <figcaption>Imagem ilustrativa. <strong>Beba com moderação.</strong></figcaption>
       </figure>
     </section>
     <section id="encontro" class="event-section" aria-labelledby="evento-titulo">
@@ -93,8 +116,17 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div><a class="header-name" href="./"><img src="assets/logo.webp" alt="CoopBeer" width="1073" height="261"></a><p>Rio de Janeiro, Brasil.</p></div>
-      <div class="footer-info"><a href="https://github.com/CoopBeer">GitHub</a><p>Consumo responsável. Venda de bebidas alcoólicas proibida a menores de 18 anos.</p></div>
+      <div class="footer-info"><a href="https://github.com/CoopBeer">GitHub</a></div>
+    </div>
+    <div class="wrap legal-warning">
+      <span class="age-mark" aria-hidden="true">18+</span>
+      <div>
+        <p><strong>Beba com moderação. Se beber, não dirija.</strong></p>
+        <p>É proibido vender, ofertar, fornecer, entregar ou permitir o consumo de bebidas alcoólicas a menores de 18 anos, ainda que gratuitamente.</p>
+        <p class="legal-reference">Lei Estadual RJ nº 6.153/2012 e art. 243 do Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990).</p>
+      </div>
     </div>
   </footer>
+  </div>
 </body>
 </html>

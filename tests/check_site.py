@@ -12,6 +12,7 @@ class SiteParser(HTMLParser):
         self.urls = []
         self.h1 = 0
         self.lang = None
+        self.elements = {}
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -22,13 +23,15 @@ class SiteParser(HTMLParser):
         if "id" in attrs:
             assert attrs["id"] not in self.ids, f"Duplicate id: {attrs['id']}"
             self.ids.add(attrs["id"])
+            self.elements[attrs["id"]] = attrs
         for attr in ("href", "src"):
             if attr in attrs:
                 self.urls.append(attrs[attr])
 
 
 parser = SiteParser()
-parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+html = (ROOT / "index.html").read_text(encoding="utf-8")
+parser.feed(html)
 assert parser.lang == "pt-BR"
 assert parser.h1 == 1
 for raw in parser.urls:
@@ -40,4 +43,14 @@ for raw in parser.urls:
     if url.fragment and not url.path:
         assert url.fragment in parser.ids, f"Missing anchor: {raw}"
 assert {"conteudo", "proposta", "encontro", "participar"} <= parser.ids
-print("Site structure and local links: OK")
+assert {"age-gate", "age-title", "age-question", "age-denied", "age-yes", "age-no", "site-content"} <= parser.ids
+assert {"hidden", "inert"} <= parser.elements["site-content"].keys()
+assert "hidden" not in parser.elements["age-gate"]
+assert "hidden" in parser.elements["age-denied"]
+for button in ("age-yes", "age-no"):
+    assert "disabled" in parser.elements[button]
+assert "assets/age-gate.js" in parser.urls
+assert "6.153/2012" in html and "243" in html and "ainda que gratuitamente" in html
+assert "Beba com moderação." in html
+assert "utm_source" not in html
+print("Site structure, local links and adult-audience notice: OK")
