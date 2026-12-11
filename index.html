@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3ed">
+  <meta name="theme-color" content="#242321">
   <meta name="description" content="CoopBeer, cooperativa cervejeira em formação no Rio de Janeiro. Conheça a iniciativa e acompanhe o lançamento em janeiro de 2027.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CoopBeer — Rio de Janeiro">
   <meta property="og:description" content="Uma cooperativa cervejeira em formação. Lançamento previsto para 22 de janeiro de 2027.">
   <meta property="og:url" content="https://coopbeer.github.io/">
+  <meta property="og:image" content="https://coopbeer.github.io/assets/cervejas.webp">
   <link rel="canonical" href="https://coopbeer.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -16,62 +17,88 @@
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-  <header class="wrap site-header">
-    <a class="header-name" href="./">CoopBeer</a>
-    <nav aria-label="Navegação principal">
-      <a href="#proposta">Sobre</a>
-      <a href="#encontro">Eventos</a>
-      <a href="#participar">Participe</a>
-    </nav>
-  </header>
-  <main id="conteudo" class="wrap">
-    <section class="masthead" aria-labelledby="titulo">
-      <div class="masthead-meta">
-        <span>Rio de Janeiro, RJ</span>
-        <span>Em formação</span>
-      </div>
-      <h1 id="titulo">CoopBeer</h1>
-      <p>Cooperativa cervejeira em formação.</p>
-    </section>
-    <div class="intro-grid">
-      <section class="intro" id="proposta" aria-labelledby="sobre-titulo">
-        <h2 id="sobre-titulo">Sobre a CoopBeer</h2>
-        <p class="intro-text">Somos um grupo de pessoas que gosta de cerveja e acredita no cooperativismo.</p>
-        <p>A ideia surgiu no Rio de Janeiro: criar um empreendimento coletivo no mundo da cerveja. Queremos começar com eventos e parcerias com cervejarias, sem a necessidade de investir em uma fábrica ou em um bar próprio.</p>
-        <p>O que a CoopBeer vai se tornar depende de quem fizer parte dela. Não é preciso ser cervejeiro para participar.</p>
-      </section>
-      <section id="encontro" class="event" aria-labelledby="evento-titulo">
-        <div class="event-label"><span>Próximo evento</span><span>Lançamento previsto</span></div>
-        <time class="event-date" datetime="2027-01-22">
-          <span class="day">22<span class="date-separator">.</span>01</span>
-          <span class="year">Sexta-feira, 2027</span>
-        </time>
-        <h2 id="evento-titulo">Coopera Comigo</h2>
-        <p class="venue">Praça do Cooperativismo<br>Centro, Rio de Janeiro</p>
-        <p>Vamos apresentar a CoopBeer durante o bloco de carnaval e conhecer outras pessoas interessadas na iniciativa.</p>
-        <p class="event-note">Horário e detalhes da participação a confirmar.</p>
-      </section>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="header-name" href="./" aria-label="CoopBeer, início">Coop<span>Beer</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#proposta">Sobre</a>
+        <a href="#encontro">Eventos</a>
+        <a class="nav-join" href="#participar">Participe <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <section class="content-section" aria-labelledby="atividades-titulo">
-      <h2 id="atividades-titulo">O que estamos pensando em fazer</h2>
-      <div class="activities">
-        <p>Fornecer cerveja para eventos, inclusive de outras cooperativas.</p>
-        <p>Organizar encontros, degustações e visitas a cervejarias.</p>
-        <p>Desenvolver receitas e rótulos próprios, com produção em parceria e ingredientes de cooperativas brasileiras.</p>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <div class="hero-inner">
+          <p class="place">Rio de Janeiro, Brasil</p>
+          <h1 id="titulo">CoopBeer</h1>
+          <p class="hero-subtitle">Cooperativa cervejeira<br class="desktop-break"> em formação.</p>
+          <p class="hero-description">Somos um grupo de pessoas que gosta de cerveja e acredita no cooperativismo.</p>
+          <a class="hero-link" href="#encontro">Nosso primeiro evento <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
-      <p class="note">São ideias para discutirmos. As próximas atividades serão definidas pelo grupo.</p>
+      <figure class="hero-photo">
+        <img src="assets/encontro.webp" alt="Mãos erguendo copos de cerveja em um encontro" width="1370" height="975" fetchpriority="high">
+        <figcaption>Foto ilustrativa · <a href="https://unsplash.com/photos/friends-toasting-with-glasses-of-beer-TesbfeRBCnc">Christian Agbede / Unsplash</a></figcaption>
+      </figure>
     </section>
-    <section class="content-section participation" id="participar" aria-labelledby="participar-titulo">
+    <section id="encontro" class="event-section" aria-labelledby="evento-titulo">
+      <div class="wrap event-inner">
+        <div class="event-date">
+          <p>Próximo evento</p>
+          <time datetime="2027-01-22"><span class="day">22</span><span class="month">JAN<span>2027</span></span></time>
+          <p class="weekday">Sexta-feira</p>
+        </div>
+        <div class="event-info">
+          <p class="event-kicker">Lançamento previsto</p>
+          <h2 id="evento-titulo">Coopera Comigo</h2>
+          <p>Vamos apresentar a CoopBeer durante o bloco de carnaval e conhecer quem quer fazer parte da iniciativa.</p>
+        </div>
+        <div class="event-location">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <p><strong>Praça do Cooperativismo</strong><br>Centro, Rio de Janeiro</p>
+          <p class="event-note">Horário e detalhes da participação a confirmar.</p>
+        </div>
+      </div>
+    </section>
+    <section class="about wrap" id="proposta" aria-labelledby="sobre-titulo">
+      <figure class="about-photo">
+        <img src="assets/cervejas.webp" alt="Quatro estilos de cerveja em uma régua de degustação" width="1440" height="960" loading="lazy">
+        <figcaption>Foto ilustrativa · <a href="https://unsplash.com/photos/a-group-of-beer-glasses-on-a-table-9sdLilRcTI4">Daniel / Unsplash</a></figcaption>
+      </figure>
+      <div class="about-copy">
+        <h2 id="sobre-titulo">Sobre a<br> CoopBeer</h2>
+        <p class="intro-text">A ideia surgiu no Rio de Janeiro: criar um empreendimento coletivo no mundo da cerveja.</p>
+        <p>Queremos começar com eventos e parcerias com cervejarias, sem a necessidade de investir em uma fábrica ou em um bar próprio.</p>
+        <p>O que a CoopBeer vai se tornar depende de quem fizer parte dela. Não é preciso ser cervejeiro para participar.</p>
+      </div>
+    </section>
+    <section class="plans" aria-labelledby="atividades-titulo">
+      <div class="wrap plans-inner">
+        <h2 id="atividades-titulo">O que estamos<br> pensando em fazer</h2>
+        <div class="activities">
+          <article><h3>Eventos</h3><p>Fornecer cerveja para eventos, inclusive de outras cooperativas.</p></article>
+          <article><h3>Encontros</h3><p>Organizar degustações, visitas a cervejarias e atividades de formação.</p></article>
+          <article><h3>Cervejas</h3><p>Desenvolver receitas e rótulos próprios com produção em parceria e ingredientes de cooperativas brasileiras.</p></article>
+        </div>
+        <p class="note">São ideias para discutirmos. As próximas atividades serão definidas pelo grupo.</p>
+      </div>
+    </section>
+    <section class="participation wrap" id="participar" aria-labelledby="participar-titulo">
+      <h2 id="participar-titulo">Quer participar?</h2>
       <div>
-        <h2 id="participar-titulo">Quer participar?</h2>
         <p>Estamos reunindo pessoas interessadas em fundar a CoopBeer. Queremos conhecer suas ideias e saber de que forma você gostaria de contribuir.</p>
         <p>Depois do lançamento, vamos nos reunir para avaliar o evento e decidir os próximos passos. Ainda não abrimos o cadastro formal de cooperados.</p>
+        <a href="#encontro" class="join-link">Conheça nosso próximo encontro <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <div><strong>CoopBeer</strong><p>Rio de Janeiro, Brasil.</p></div>
-    <div><a href="https://github.com/CoopBeer">GitHub</a><p>Consumo responsável. Venda de bebidas alcoólicas proibida a menores de 18 anos.</p></div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="header-name" href="./">Coop<span>Beer</span></a><p>Rio de Janeiro, Brasil.</p></div>
+      <div class="footer-info"><a href="https://github.com/CoopBeer">GitHub</a><p>Consumo responsável. Venda de bebidas alcoólicas proibida a menores de 18 anos.</p></div>
+    </div>
   </footer>
 </body>
 </html>
