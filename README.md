@@ -24,9 +24,11 @@ A CoopBeer está em formação. A identidade visual desta versão é provisória
 
 O repositório é público. Use issues para tarefas, correções ou melhorias concretas do site. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.
 
-### Identidade visual e fotografias
+### Identidade visual e imagens
 
-- `assets/logo.svg`: vetorização da logo provisória fornecida para uso no site, preservando a composição em azul e cobre.
-- `assets/encontro.webp` e `assets/cervejas.webp`: recortes de fotografias do acervo do Untappd de um dos integrantes, disponibilizado para a iniciativa. Não representam produtos comerciais próprios da CoopBeer. Sem pessoas identificáveis ou marca aplicada à fotografia.
+- `assets/logo-original.webp`: recorte da imagem original da marca provisória fornecida pelo grupo.
+- `assets/logo.webp`: versão com fundo transparente obtida do recorte original, sem alterar a geometria da marca.
+- `assets/logo.svg` e `assets/favicon.svg`: versões vetorizadas provisórias.
+- `assets/hero.webp`: imagem ilustrativa gerada por IA, com a marca aplicada a um copo. Não é fotografia documental nem representa um produto já comercializado pela CoopBeer. Exibida com o enquadramento completo.
 
-As imagens são servidas localmente, sem bancos externos e sem dependências de serviços de fotografia.
+Os arquivos são servidos localmente, sem bancos externos.
