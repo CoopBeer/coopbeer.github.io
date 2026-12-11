@@ -1,0 +1,25 @@
+# CoopBeer
+
+Site público da CoopBeer, iniciativa cooperativista em formação no Rio de Janeiro.
+
+**Site:** https://coopbeer.github.io/
+
+## Desenvolvimento
+
+HTML e CSS estáticos, sem dependências de execução, fontes externas, cookies ou rastreadores. Para visualizar localmente:
+
+```sh
+python3 -m http.server 8000
+```
+
+Abra http://localhost:8000. Execute `python3 tests/check_site.py` para verificar a estrutura e os links locais.
+
+## Publicação
+
+GitHub Pages, a partir da raiz da branch `main`. Alterações no site são publicadas após atualização da branch e implantação pelo Pages.
+
+## Conteúdo e identidade
+
+A CoopBeer está em formação. A identidade visual desta versão é provisória e não utiliza a Cooperative Marque oficial. O encontro de 22/01/2027 é apresentado como previsto, sem anunciar a constituição jurídica ou condições de venda ainda não confirmadas.
+
+O canal de discussão é público. Não publique dados pessoais, informações financeiras internas ou convites de grupos privados no repositório.
